@@ -864,6 +864,29 @@
         "parent": null,
         "children": []
       }
+    },
+    {
+      "slug": "scout-2026-11-30-coda-compositional",
+      "type": "scout",
+      "method": "Compositional data analysis (Aitchison log-ratio balances)",
+      "date": "2026-11-30",
+      "title": "Scout: closure hides a positive dividend-buyback link in the payout mix",
+      "dek": "Compositional data analysis from geochemistry (Aitchison 1982; R compositions, zCompositions), run on public stress-test results and Y-9C payouts for Q3, 342 firm-years 2013\u20132025. Raw dividend and buyback shares correlate +0.02, but closure alone would give \u22120.35 (95% band \u22120.43 to \u22120.27); log-ratio proportionality is +0.53 against a null of \u22120.34 to \u22120.09. Miss: the stress path does not clearly steer the dividend/buyback channel (drawdown cluster t \u22121.77; plain share OLS sees the same). Walk-forward, a zero-aware hurdle beats ARDL on dividend share by 2.5% (0.2349 vs 0.2408), nine test years. All numbers computed. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "compositional data",
+        "log-ratio",
+        "payout mix",
+        "Q3",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/m/coda-compositional.html",
+        "parent": null,
+        "children": []
+      }
     }
   ]
 }
