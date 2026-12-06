@@ -887,6 +887,52 @@
         "parent": null,
         "children": []
       }
+    },
+    {
+      "slug": "scout-2026-12-01-wsyn-synchrony",
+      "type": "scout",
+      "method": "Wavelet synchrony (wsyn: phasor mean field, wavelet linear models)",
+      "date": "2026-12-01",
+      "title": "Scout: by timescale, spring 2020 is when settlement fails moved most in step",
+      "dek": "Wavelet synchrony tools from population ecology (Sheppard et al. 2016, 2019; R wsyn 1.0.4), run on public NY Fed dealer fails, OFR tri-party volume and Form PF for Q1, 618 weeks 2014\u20132026. Fails are synchronised beyond chance in every band (p 0.001; test size 3.7\u20135.0% on matched AR(1) panels). At 12\u201352 weeks March\u2013June 2020 reaches 0.89 (null 95% 0.35), while the usual 26-week correlation is 0.20 then and peaks in March 2025. Own tri-party volume is linked to fails at 4\u201312 weeks in both eras (drop test p 0.002) where pooled OLS sees nothing, but explains only 3.5% of fails synchrony. Misses: Form PF's 63% 'explained' is not significant (p 0.12); no walk-forward gain over ARDL (1.019x, DM p 0.33). All numbers computed. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "wavelet synchrony",
+        "Moran effect",
+        "settlement fails",
+        "Q1",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/m/wsyn-synchrony.html",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-12-06-dd-simca",
+      "type": "scout",
+      "method": "Data-driven SIMCA (DD-SIMCA; ddsimca 1.1.0)",
+      "date": "2026-12-06",
+      "title": "Scout: one-class label models flag text-vs-numbers mismatches at an honest false-alarm rate",
+      "dek": "Data-driven SIMCA from chemometrics (Rodionova, Oliveri & Pomerantsev 2016; Kucheryavskiy et al. 2024; ddsimca 1.1.0), run on the SYNTHETIC mock budgets for Q2.2. One model per stated label flags clean programs at 1.5\u20135.4% (target 5%). On the Corning mock, all 11 planted 'people, actually vendor' programs are rejected as off-pattern and all 23 clean false alarms as merely big. Misses: no more planted mismatches found than Mahalanobis (10/17) or logistic regression (13/17) on the Morgan Stanley mock (6/17; 17/17 after an exploratory outlier refit); drift invisible; a volatility screen beats it walk-forward. Demo reproduced exactly. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "obscure",
+      "tags": [
+        "DD-SIMCA",
+        "one-class classification",
+        "class modelling",
+        "Q2",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-12-06.html#dd-simca",
+        "parent": null,
+        "children": []
+      }
     }
   ]
 }
