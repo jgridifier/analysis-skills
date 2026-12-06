@@ -1,938 +1,938 @@
 {
- "site": "analysis-skills newsroom",
- "repo": "https://github.com/jgridifier/analysis-skills",
- "articles": [
-  {
-   "slug": "denselines",
-   "type": "method",
-   "method": "denselines",
-   "date": "2026-11-13",
-   "title": "DenseLines: a density view of a thousand overlapping short series",
-   "dek": "Moritz & Fisher (arXiv:1808.06019). A NumPy port of the authors' Rust reference, promoted on Jared's 2026-11-13 approval. Gap-case invariants replayed; Rust pixel-parity (max rel. diff 2.1e-7 on the scout) was not re-run. Stage 2–3 on the real panels has not been run. Scout data were SYNTHETIC mock budgets.",
-   "verdict": "promoted (scout evidence; Stage 2–3 not yet run)",
-   "status": "promoted",
-   "novelty": "obscure",
-   "tags": [
-    "DenseLines",
-    "line density",
-    "visualization",
-    "Q2",
-    "run-line-density-chart"
-   ],
-   "links": {
-    "self": "articles/denselines.html",
-    "parent": null,
-    "children": [],
-    "code": "methods/denselines",
-    "results": "methods/denselines/RESULTS.md",
-    "skill": "skills/run-line-density-chart/SKILL.md"
-   }
-  },
-  {
-   "slug": "ebnm",
-   "type": "method",
-   "method": "ebnm",
-   "date": "2026-11-13",
-   "title": "ebnm: shrink many noisy observations and call which moves are real",
-   "dek": "Empirical Bayes normal means (Willwerscheid, Carbonetto & Stephens, JSS 2025), promoted on Jared's 2026-11-13 approval. Scout (SYNTHETIC mock budgets): pooling cuts 2025-level log RMSE 0.146 → 0.108 and 0.138 → 0.109; lfsr < 0.05 called 91 real moves with 0 wrong signs vs BH 14. No gain on text vs numbers. Stage 2–3 on the real panels has not been run.",
-   "verdict": "promoted (scout evidence; Stage 2–3 not yet run)",
-   "status": "promoted",
-   "novelty": "niche",
-   "tags": [
-    "ebnm",
-    "empirical Bayes",
-    "shrinkage",
-    "Q2",
-    "run-empirical-bayes-shrinkage"
-   ],
-   "links": {
-    "self": "articles/ebnm.html",
-    "parent": null,
-    "children": [],
-    "code": "methods/ebnm",
-    "results": "methods/ebnm/RESULTS.md",
-    "skill": "skills/run-empirical-bayes-shrinkage/SKILL.md"
-   }
-  },
-  {
-   "slug": "codyn",
-   "type": "method",
-   "method": "codyn",
-   "date": "2026-11-13",
-   "title": "codyn rank clocks: who moves, and whether the group co-moves",
-   "dek": "Community-dynamics metrics (Hallett et al., MEE 2016), promoted on Jared's 2026-11-13 approval of rank clocks. Scout (public Y-9C proxy, descriptive): 14-dealer raw-volume VR = 4.45 vs cyclic-shift null 0.44–2.00; foreign-only VR = 0.73, inside its null; composition walks (p = 0.001). Stage 2–3 on the real panels has not been run.",
-   "verdict": "promoted (scout evidence; Stage 2–3 not yet run)",
-   "status": "promoted",
-   "novelty": "niche",
-   "tags": [
-    "codyn",
-    "rank clocks",
-    "variance ratio",
-    "Q1",
-    "run-community-rank-analysis"
-   ],
-   "links": {
-    "self": "articles/codyn.html",
-    "parent": null,
-    "children": [],
-    "code": "methods/codyn",
-    "results": "methods/codyn/RESULTS.md",
-    "skill": "skills/run-community-rank-analysis/SKILL.md"
-   }
-  },
-  {
-   "slug": "scout-2026-11-19-poset-ranking",
-   "type": "scout",
-   "method": "Partial-order ranking (netrankr)",
-   "date": "2026-11-19",
-   "title": "Scout: weight-free dominance ranking shows which stress-test trade-offs payouts actually follow",
-   "dek": "Partial-order ranking with exact rank probabilities from network science and environmental chemistry (Schoch, Social Networks 2018; netrankr 2.0.0), run on public stress-test results for Q3: 13 severely adverse exercises 2013–2025, 360 firm-years. Where one firm is worse on all three indicators it paid out less in 71.5% of 2,203 pairs (null 50%, p = 0.0002). 55% of pairs are trade-offs; there, payouts follow pre-tax income (0.639) and run against the loan-loss rate (0.409), which an equal-weight composite averages to 0.552. In 2021–25 pairs where the SCB disagrees with the path, payouts follow the path in 78.9%. Walk-forward miss: 0.36 vs OLS 0.46, ARDL 0.67, SARIMAX 0.65. netrankr vignette reproduced. Scout status: recommend; not started.",
-   "verdict": "scout: recommend",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "partial order",
-    "Hasse diagram",
-    "ranking",
-    "Q3",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-19.html#poset-ranking",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-19-phylo-signal",
-   "type": "scout",
-   "method": "Phylogenetic signal and LIPA (phylosignal)",
-   "date": "2026-11-19",
-   "title": "Scout: comparative-biology signal tests show noise hides half the program hierarchy's growth signal",
-   "dek": "Blomberg's K, Pagel's λ and local indicators of phylogenetic association (Keck et al., Ecology and Evolution 2016; phylosignal 1.3.1), run on the SYNTHETIC mock ZBB datasets for Q2 with the label hierarchy as the tree. λ of per-program growth is 0.52 vs 1.22 noise-free (Corning-like) and 0.78 vs 1.12 (MS-like); a scrubbed-text tree carries less (0.35, 0.57). A relatives' mean beats a per-program OLS trend by 7.2% and 14.3% RMSE, about as well as ARDL(1). LIPA misses on mismatch (AUC 0.59, 0.53 vs OLS 0.74, 0.65) and drift. Brownian checks reproduced. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "phylogenetic signal",
-    "hierarchy",
-    "spatial autocorrelation",
-    "Q2",
-    "exotic-transfer",
-    "SYNTHETIC"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-19.html#phylo-signal",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-20-lkif",
-   "type": "scout",
-   "method": "Liang–Kleeman information flow (LK_Info_flow)",
-   "date": "2026-11-20",
-   "title": "Scout: climate-science information flow finds spread moves feed fails uncertainty, but its built-in test is just Granger",
-   "dek": "Liang–Kleeman information flow from climate dynamics (Liang, Entropy 2021; LK_Info_flow 3.1.2.1), run on public repo aggregates for Q1: 399 weeks 2018–2025 of fails, DVP and tri-party volumes, the DVP − tri-party spread, leveraged-fund positioning and VIX. Spread moves precede fails and raise their uncertainty (τ +1.7%, bootstrap p = 0.033) and damp DVP volume (τ −3.6%, p = 0.013); none survive Holm. Positioning → fails is Granger-significant (p = 0.012) with no flow (τ −0.10%). The package's test equals the lag-1 Granger t and rejects true-zero links 14–20% of the time on these series. Monthly Form PF: no flow. Walk-forward miss (−2.4% RMSE, DM p = 0.57). Liang (2021) network reproduced within 0.4 pp. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "information flow",
-    "causality",
-    "climate dynamics",
-    "Q1",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-20.html#lkif",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-20-nca-ceiling",
-   "type": "scout",
-   "method": "Necessary Condition Analysis (NCA)",
-   "date": "2026-11-20",
-   "title": "Scout: necessity ceilings show the stressed capital trough gates payouts; the SCB almost never binds",
-   "dek": "Necessary Condition Analysis from organization science (Dul, ORM 2016; Dul, van der Laan & Kuik, ORM 2020; NCA 5.1.0), run on public stress-test results for Q3: 13 severely adverse exercises 2013–2025, 360 firm-years. The stressed minimum CET1 ratio caps payout/RWA beyond what its correlation produces (d 0.245 vs 95th pct 0.211 under a Gaussian-copula null, p = 0.012; within-year p = 0.0002), also for dividends and buybacks. The drawdown passes the standard NCA test but its ceiling is correlation-made (p = 0.48). The trough binds for 69% of firm-years, the SCB for 1.5%. The default NCA test calls correlated-only data necessary 56–74% of the time at ρ 0.3. Misses: total payout fragile to the top-2% trim; envelope looser than a 95% quantile line. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "necessary condition",
-    "ceiling",
-    "stress tests",
-    "Q3",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-20.html#nca-ceiling",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-23-gaussian-pid",
-   "type": "scout",
-   "method": "Partial information decomposition (Gaussian PID)",
-   "date": "2026-11-23",
-   "title": "Scout: the stress buffer's payout news is synergy with the drawdown, i.e. the dividend add-on",
-   "dek": "Partial information decomposition from computational neuroscience (Williams & Beer 2010; Barrett, PRE 2015; Kay & Ince 2018; dit, gpid, gcmi), run on public stress-test results and Y-9C payouts for Q3, 2021–2025, 132 firm-years. Within a test year the SCB carries 0.023 bits about payout/RWA, all shared with the drawdown; the pair adds 0.097 bits of MMI synergy (firm-bootstrap CI 0.008–0.186; within-year Freedman–Lane p = 0.0002), which is the SCB's planned-dividend add-on. OLS reads the same data as a positive SCB effect (t = +5.07, VIF 6.5). Miss: under Idep and the measure-free Hi-Fi bound the synergy CI reaches 0. Shared information of drawdown and pre-tax income rose 0.036 → 0.128 bits after 2020 (p = 0.033). All numbers computed. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "partial information decomposition",
-    "synergy",
-    "stress tests",
-    "Q3",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/m/gaussian-pid.html",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-18-stem",
-   "type": "scout",
-   "method": "STEM (Short Time-series Expression Miner)",
-   "date": "2026-11-18",
-   "title": "Scout: a genomics short-series miner says which budget shapes are real, where k-means just returns clusters",
-   "dek": "STEM from genomics (Ernst, Nau & Bar-Joseph, Bioinformatics 2005; Ernst & Bar-Joseph, BMC Bioinformatics 2006; stem.jar 1.3.15), run on the SYNTHETIC mock ZBB datasets for Q2. 7 and 5 of 50 fixed shapes are over-represented on the Corning-like and MS-like mocks; with years shuffled, 1 and 0, while k-means still returns 10 and 5 clusters. Using the budget as a same-year replicate (exploratory) lifts the share of programs on their noise-free shape from 0.31 to 0.47 and 0.75 to 0.82. K-means at the same k matches or beats it on 5 of 7 planted groups, and its text-vs-numbers flag loses to an OLS slope. Paper simulation reproduced in 20 of 20 seeds; NumPy port identical to the jar. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "short time series",
-    "clustering",
-    "genomics",
-    "Q2",
-    "exotic-transfer",
-    "SYNTHETIC"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-18.html#stem",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-18-hysteresis-index",
-   "type": "scout",
-   "method": "Storm concentration–discharge hysteresis index",
-   "date": "2026-11-18",
-   "title": "Scout: a river-chemistry loop index finds repo spreads peak after settlement fails, mostly at quarter-ends",
-   "dek": "The Lloyd et al. (HESS 2016) hysteresis index and Vaughan et al. (WRR 2017) flushing index from catchment hydrology, run on public weekly repo and settlement-fails aggregates for Q1. In 13 fails storms (2019–2026), the DVP minus tri-party spread lags fails (mean HI −0.17, 6 of 13 storms clearly anticlockwise, none clockwise; circular-shift p = 0.042, Holm 0.126). With quarter-end weeks masked (post hoc) it falls to −0.08 (p = 0.35). DVP volume and leveraged-fund positioning show no loop, and a limb term adds nothing to an ARDL walk-forward (RMSE +0.5%). Lloyd Fig. 1 reproduced exactly. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "hysteresis",
-    "storm loops",
-    "hydrology",
-    "repo",
-    "Q1",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-18.html#hysteresis-index",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-17-eca",
-   "type": "scout",
-   "method": "Event coincidence analysis (ECA)",
-   "date": "2026-11-17",
-   "title": "Scout: climate-impact event coincidence finds financing fails spike a week after leveraged-fund unwinds",
-   "dek": "Event coincidence analysis from climate-impact science (Donges et al., EPJ ST 2016; CoinCalc 2.0), run on public weekly repo, settlement-fails and CFTC positioning aggregates for Q1. 26% of financing-fails spike weeks come exactly one week after a big leveraged-fund unwind (vs about 10% by chance, circular-shift p = 0.008); builds show nothing and the reverse direction is not significant. The package's Poisson test has a 9.2–9.4% false-positive rate at nominal 5% on these clustered series. Paper examples reproduced exactly. Scout status: recommend for promote workflow; not started, awaiting Jared's pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "event coincidence",
-    "precursors",
-    "climate science",
-    "repo",
-    "Q1",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-17.html#eca",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-17-statis",
-   "type": "scout",
-   "method": "STATIS multi-table analysis",
-   "date": "2026-11-17",
-   "title": "Scout: STATIS finds the stress-test and payout pattern split into pre- and post-2020 eras",
-   "dek": "STATIS from sensory science and ecology (Lavit et al., CSDA 1994; Abdi et al., WIREs 2012; ade4 1.7.24), run on 13 public stress-test exercises (7 variables) for Q3. The joint pattern splits into 2013–19 and 2020–25 eras (exact p = 0.023; modified RV 0.016), with the best cut at 2021 (exploratory); no single pair is familywise significant (max-T p = 0.11), and the year-departure bootstrap was invalid. NumPy core at 3e-13 parity with ade4. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "multi-table",
-    "RV coefficient",
-    "sensory science",
-    "stress tests",
-    "Q3",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-17.html#statis",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-16-ecofolio",
-   "type": "scout",
-   "method": "Mean-variance portfolio effect (ecofolio)",
-   "date": "2026-11-16",
-   "title": "Scout: Taylor’s power law says the mock program books are not as diversified as CV-based measures claim",
-   "dek": "Mean-variance portfolio effects from fisheries ecology (Anderson, Cooper & Dulvy, Methods in Ecology and Evolution 2013; ecofolio 0.1.0), run on the SYNTHETIC mock ZBB datasets for Q2.3/Q2.4. Program volatility scales with size at Taylor z = 1.67 / 1.77, not 2, so the average-CV portfolio effect (3.36 / 3.25) and the diversification ratio (3.14 / 3.10) overstate stability against the mean-variance effect (0.99 / 1.15). Part of the apparent diversification is noise. It loses to plain correlation as a hidden-group screen. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "portfolio effect",
-    "Taylor's power law",
-    "ecology",
-    "Q2",
-    "exotic-transfer",
-    "SYNTHETIC"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-16.html#ecofolio",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-16-pim",
-   "type": "scout",
-   "method": "Probabilistic index models (pim)",
-   "date": "2026-11-16",
-   "title": "Scout: probabilistic index models show the stress-test pre-tax path, not the drawdown, orders bank payouts",
-   "dek": "Probabilistic index models from biostatistics (Thas et al., JRSS-B 2012; pim 2.0.4), run within test years on public Fed stress-test results and FR Y-9C payouts for Q3. A bank with a one-IQR better severely adverse pre-tax path has the higher payout/RWA 68% of the time (Holm p = 0.02); drawdown adds nothing beyond it; the Adverse–SA gap adds nothing. Before 2020 the stress ranking shows up in dividends (Holm p = 0.02); after 2020, weakly, in buybacks. OLS on payout/NI loses 43% of its slope after trimming 2% of ratios; PIM moves under 2%. The scout recommends it for the promote workflow; not started, awaiting Jared’s pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "probabilistic index",
-    "rank regression",
-    "biostatistics",
-    "stress tests",
-    "Q3",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-16.html#pim",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-15-ccm",
-   "type": "scout",
-   "method": "Convergent cross mapping (pyEDM)",
-   "date": "2026-11-15",
-   "title": "Scout: convergent cross mapping finds fails and leveraged-fund positioning in the repo spread’s dynamics, not in each other",
-   "dek": "Convergent cross mapping from fisheries ecology (Sugihara et al., Science 2012; Ye et al., Scientific Reports 2015; pyEDM 2.5.7), run on public CFTC TFF, NY Fed fails and OFR repo aggregates for Q1.5. Weekly fails cross-map the DVP–tri-party spread (ρ = 0.33) and so do leveraged-fund Treasury-futures position changes (ρ = 0.25): shift-null p = 0.005, Holm 0.05 (the 200-surrogate floor), stable across halves. Positioning and fails don’t cross-map either way, though linear Granger rejects both ways. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "CCM",
-    "empirical dynamic modeling",
-    "ecology",
-    "positioning vs funding",
-    "Q1",
-    "exotic",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-15.html#m1",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-15-kairos",
-   "type": "scout",
-   "method": "Seriation + event dates (kairos/tabula)",
-   "date": "2026-11-15",
-   "title": "Scout: archaeological seriation dates the repo market’s venue and tenor mix, and Form PF borrowing growth sets its pace",
-   "dek": "Correspondence-analysis seriation, Porčić’s significance test, Bellanger–Husi event dates and EPPM battleship plots from archaeology (kairos 2.3.0, tabula 3.3.2), run on public OFR repo and SEC Form PF aggregates for Q1.4. The 9-segment mix orders 101 months almost exactly by date (Spearman −0.96, p < 0.001). A walk-forward mix clock errs by 1.06 years vs 1.92 naive. Form PF total borrowing growth leads the clock’s speed by 3–6 months (r = 0.56, Holm p = 0.009). The scout recommends it for the promote workflow; not started, awaiting Jared’s pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "obscure",
-   "tags": [
-    "seriation",
-    "event dates",
-    "archaeology",
-    "battleship plot",
-    "Q1",
-    "exotic",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-15.html#m2",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-14-crqa",
-   "type": "scout",
-   "method": "CRQA (crqa)",
-   "date": "2026-11-14",
-   "title": "Scout: cross-recurrence shows when Treasury fails and repo spreads move together, and when they stop",
-   "dek": "Cross-recurrence quantification analysis (Coco & Dale, Frontiers in Psychology 2014; The R Journal 2021), run on public Form PF, OFR repo and NY Fed fails aggregates for Q1. The run was interrupted on 11-14 and completed on 11-15. Weekly financing fails and the DVP–tri-party spread are anti-recurrent in the same week (p = 0.011), from late 2018 to mid-2025, and not in the late-2025 fails spike. Form PF prime-broker borrowings show no familywise lead or lag. The first pass's windowed null was shift-invariant; that is fixed. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "CRQA",
-    "recurrence",
-    "cognitive science",
-    "lead/lag",
-    "Q1",
-    "exotic"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-14.html#m1",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-14-idr",
-   "type": "scout",
-   "method": "IDR (isodistrreg)",
-   "date": "2026-11-14",
-   "title": "Scout: isotonic distributional regression says the stress path, not the buffer, describes payouts",
-   "dek": "Isotonic distributional regression (Henzi, Ziegel & Gneiting, JRSS-B 2021; CRAN isodistrreg with a Rust core), run on public Fed stress-test results and FR Y-9C payouts for Q3. The run was interrupted on 11-14 and completed on 11-15. Projected pre-tax income gives 15% CRPS skill over climatology for next payout ranks (p = 0.003). The SCB alone gives none (−1.9%), with 38% of firm-years at the floor. IDR beats OLS on raw payouts, but loses with a 2-D partial order. The scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "IDR",
-    "distributional regression",
-    "weather forecasting",
-    "CRPS",
-    "Q3",
-    "exotic"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-14.html#m2",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-13-ebnm",
-   "type": "scout",
-   "method": "ebnm",
-   "date": "2026-11-13",
-   "title": "Scout: ebnm tells which of a thousand noisy budget moves are real",
-   "dek": "Empirical Bayes normal means (Willwerscheid, Carbonetto & Stephens, Journal of Statistical Software 2025), run on SYNTHETIC mock ZBB budgets for Q2. These are not real budgets. Pooling cuts each program's 2025-level error by 21–26%. lfsr < 0.05 calls 91 real year-on-year moves on the Corning mock, all with the right sign, where BH calls 14. It does not help on text vs numbers. The scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "ebnm",
-    "empirical Bayes",
-    "statistical genetics",
-    "shrinkage",
-    "Q2",
-    "exotic",
-    "synthetic"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-13.html#m1",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-13-denselines",
-   "type": "scout",
-   "method": "DenseLines",
-   "date": "2026-11-13",
-   "title": "Scout: DenseLines draws a thousand short budget lines as one density, once made gap-safe",
-   "dek": "Density line charts (Moritz & Fisher, arXiv 2018), run on SYNTHETIC mock ZBB budgets for Q2. The NumPy port matches the authors' Rust reference pixel for pixel (max rel. diff 2.1e-7) but is 10–120× slower. The reference renders start/stop portfolios as all-NaN. A residual brush plus a text keyword finds 94% of a hidden AI-demand group, but the brush is bandwidth-fragile. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "obscure",
-   "tags": [
-    "DenseLines",
-    "visualization",
-    "HCI",
-    "Rust",
-    "Q2",
-    "exotic",
-    "synthetic"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-13.html#m2",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-12-ecotraj",
-   "type": "scout",
-   "method": "ecotraj",
-   "date": "2026-11-12",
-   "title": "Scheduled scout (catch-up): ecotraj finds a directional residual walk in trading-asset shares",
-   "dek": "Ecological trajectory analysis (De Cáceres et al., Ecological Monographs 2019), run on a PROXY Y-9C dealer panel. Residual (non-market) clr increments on 14-dealer trading assets are directional (dir 0.595, sign-flip p = 0.008). On equity revenue the GS→JPM swap sits in residual net, but the path is not directional (sign-flip p = 0.664). Scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "ecotraj",
-    "ecology",
-    "trajectories",
-    "directionality",
-    "Q1",
-    "exotic",
-    "catch-up"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-12.html#m1",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-12-lphom",
-   "type": "scout",
-   "method": "lphom",
-   "date": "2026-11-12",
-   "title": "Scheduled scout (catch-up): lphom cannot identify a quarterly share-flow matrix from this single panel",
-   "dek": "Linear-programming voter-transfer matrices (Pavía & Romero, Sociological Methods & Research 2024). On consecutive quarters of the PROXY equity-revenue panel the matrix is not identified (median bound width 0.88); a planted 1% GS→JPM flow is not recovered. The method needs Form ADV filers as voting units. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "obscure",
-   "tags": [
-    "lphom",
-    "ecological inference",
-    "transfer matrix",
-    "Q1",
-    "exotic",
-    "catch-up"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-12.html#m2",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-12-adhoc-codyn",
-   "type": "scout",
-   "method": "codyn",
-   "date": "2026-11-12",
-   "title": "Ad hoc scout: codyn rank clocks and a variance ratio from ecology, aimed at Q1",
-   "dek": "Community-dynamics metrics (Hallett et al., Methods in Ecology and Evolution 2016), run on a PROXY Y-9C dealer panel. US dealer volumes co-move (Schluter VR = 4.45 vs a cyclic-shift null of 0.44–2.00); foreign IHC volumes do not (VR = 0.73, inside the null). Rank clocks make the GS→JPM equity-revenue swap visible. Scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "codyn",
-    "ecology",
-    "rank clocks",
-    "variance ratio",
-    "Q1",
-    "ad hoc",
-    "exotic"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-12-adhoc.html#m1",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-12-adhoc-proportionality",
-   "type": "scout",
-   "method": "Lovell proportionality",
-   "date": "2026-11-12",
-   "title": "Ad hoc scout: Lovell proportionality finds a sticky JPM–GS swap that gets stronger after the market is removed",
-   "dek": "A valid, no-tuning alternative to Pearson on compositions (Lovell et al., PLoS Computational Biology 2015). On the PROXY equity-revenue panel, JPM–GS ρ = −0.698 (BH q = 0.021) and −0.882 after residualizing on market factors (q = 0.036); JPM–MS does not survive. Pearson overstates many 14-dealer pairs. Scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "obscure",
-   "tags": [
-    "proportionality",
-    "compositional data",
-    "Lovell",
-    "Q1",
-    "ad hoc",
-    "exotic"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-12-adhoc.html#m2",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-secret-sauce",
-   "type": "scout",
-   "method": "secret-sauce",
-   "date": "2026-11-12",
-   "title": "Secret sauce plans for changeforest, partykit, MARSS and InspectChangepoint",
-   "dek": "Exactly three avenues per method — Engineering, Math, and a new use on our data — grounded in the 11-10 and 11-11 runs. Top picks are all math: a dependence-aware changeforest test, time-series-valid partykit splits, a short-sample sticky label for the MARSS decomposition (a v0.1-era framework, not a forecast), and an Inspect procedure with the right size under persistent shares. Plans only.",
-   "verdict": "scout: plans only",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "secret sauce",
-    "changeforest",
-    "partykit",
-    "MARSS",
-    "InspectChangepoint"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/secret-sauce.html",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "changeforest",
-   "type": "method",
-   "method": "changeforest",
-   "date": "2026-11-10",
-   "title": "changeforest: a random forest that dates regime breaks, once you stop feeding it levels",
-   "dek": "Rust-core change-point detection that sees volatility and correlation breaks a mean test misses. Reproduced exactly in all three applications; recommended for promotion with a mandatory persistence check, awaiting Jared's approval.",
-   "verdict": "recommended, awaiting approval",
-   "tags": [
-    "changeforest",
-    "change-points",
-    "Rust",
-    "run-changepoint-analysis"
-   ],
-   "links": {
-    "self": "articles/changeforest.html",
-    "parent": null,
-    "children": [
-     "articles/changeforest-app1.html",
-     "articles/changeforest-app2.html",
-     "articles/changeforest-app3.html"
-    ],
-    "code": "methods/changeforest",
-    "results": "methods/changeforest/RESULTS.md",
-    "skill": "skills/run-changepoint-analysis/SKILL.md"
-   },
-   "status": "recommended, awaiting approval",
-   "novelty": "niche"
-  },
-  {
-   "slug": "changeforest-app1",
-   "type": "application",
-   "method": "changeforest",
-   "date": "2026-11-10",
-   "title": "Weekly rate and stress regimes: 35 breaks, and a null that finds just as many",
-   "dek": "On weekly changes of six series the break dates reproduce exactly, but a stationary VAR(1) null produces 20–37 breaks too. Prewhitening leaves 12 stable breaks.",
-   "verdict": "null failed raw; passes prewhitened",
-   "tags": [
-    "changeforest",
-    "weekly",
-    "prewhitening",
-    "run-changepoint-analysis"
-   ],
-   "links": {
-    "self": "articles/changeforest-app1.html",
-    "parent": "articles/changeforest.html",
-    "children": [],
-    "code": "methods/changeforest/applications/1",
-    "results": "methods/changeforest/applications/1/out/results.json",
-    "skill": "skills/run-changepoint-analysis/SKILL.md"
-   },
-   "status": "recommended, awaiting approval",
-   "novelty": "niche"
-  },
-  {
-   "slug": "changeforest-app2",
-   "type": "application",
-   "method": "changeforest",
-   "date": "2026-11-10",
-   "title": "Daily volatility and correlation regimes in 9,174 days of rates and VIX",
-   "dek": "28 breaks, 23 stable across seeds, zero under both nulls, zero for a mean-change test: this is the use changeforest is built for.",
-   "verdict": "all gates pass",
-   "tags": [
-    "changeforest",
-    "daily",
-    "volatility",
-    "correlation",
-    "run-changepoint-analysis"
-   ],
-   "links": {
-    "self": "articles/changeforest-app2.html",
-    "parent": "articles/changeforest.html",
-    "children": [],
-    "code": "methods/changeforest/applications/2",
-    "results": "methods/changeforest/applications/2/out/results.json",
-    "skill": "skills/run-changepoint-analysis/SKILL.md"
-   },
-   "status": "recommended, awaiting approval",
-   "novelty": "niche"
-  },
-  {
-   "slug": "changeforest-app3",
-   "type": "application",
-   "method": "changeforest",
-   "date": "2026-11-10",
-   "title": "Credit spreads have had three regimes since 1990, split in Aug 1998 and Jul 2012",
-   "dek": "New application: monthly changes of the GZ spread, excess bond premium, VIX and the 10y. Two breaks, both stable, zero under both nulls.",
-   "verdict": "all gates pass",
-   "tags": [
-    "changeforest",
-    "monthly",
-    "credit spreads",
-    "run-changepoint-analysis"
-   ],
-   "links": {
-    "self": "articles/changeforest-app3.html",
-    "parent": "articles/changeforest.html",
-    "children": [],
-    "code": "methods/changeforest/applications/3",
-    "results": "methods/changeforest/applications/3/out/results.json",
-    "skill": "skills/run-changepoint-analysis/SKILL.md"
-   },
-   "status": "recommended, awaiting approval",
-   "novelty": "niche"
-  },
-  {
-   "slug": "partykit",
-   "type": "method",
-   "method": "partykit",
-   "date": "2026-11-10",
-   "title": "partykit trees: readable subgroups that pass on a cross-section and overfit time series",
-   "dek": "Conditional inference trees and model-based trees reproduced exactly. They clear every gate on 3,074 counties, but a circular-shift null breaks both time-series uses. Recommended (scoped), awaiting approval. A well-known package, so less of a scout find.",
-   "verdict": "recommended (scoped), awaiting approval",
-   "tags": [
-    "partykit",
-    "ctree",
-    "MOB",
-    "R",
-    "run-regime-tree-analysis"
-   ],
-   "links": {
-    "self": "articles/partykit.html",
-    "parent": null,
-    "children": [
-     "articles/partykit-app1.html",
-     "articles/partykit-app2.html",
-     "articles/partykit-app3.html"
-    ],
-    "code": "methods/partykit",
-    "results": "methods/partykit/RESULTS.md",
-    "skill": "skills/run-regime-tree-analysis/SKILL.md"
-   },
-   "status": "recommended, awaiting approval",
-   "novelty": "well-known"
-  },
-  {
-   "slug": "partykit-app1",
-   "type": "application",
-   "method": "partykit",
-   "date": "2026-11-10",
-   "title": "A VIX-led regime tree for credit spreads: readable, stable, and not real enough",
-   "dek": "The 4-leaf tree reproduces exactly and VIX wins the root in about 70% of bootstraps. But a shifted response still splits 60% of the time, and the tree loses to the historical mean out of sample.",
-   "verdict": "null and baseline failed",
-   "tags": [
-    "partykit",
-    "ctree",
-    "time series",
-    "credit spreads",
-    "run-regime-tree-analysis"
-   ],
-   "links": {
-    "self": "articles/partykit-app1.html",
-    "parent": "articles/partykit.html",
-    "children": [],
-    "code": "methods/partykit/applications/1",
-    "results": "methods/partykit/applications/1/out/results.json",
-    "skill": "skills/run-regime-tree-analysis/SKILL.md"
-   },
-   "status": "recommended, awaiting approval",
-   "novelty": "well-known"
-  },
-  {
-   "slug": "partykit-app2",
-   "type": "application",
-   "method": "partykit",
-   "date": "2026-11-10",
-   "title": "When financial conditions tighten, credit spreads react twice as hard to VIX",
-   "dek": "A model-based tree splits once, at NFCI 0.057, and beats a calendar break. The catch: shifted state variables split 53% of the time too.",
-   "verdict": "null failed; baseline passed",
-   "tags": [
-    "partykit",
-    "MOB",
-    "time series",
-    "run-regime-tree-analysis"
-   ],
-   "links": {
-    "self": "articles/partykit-app2.html",
-    "parent": "articles/partykit.html",
-    "children": [],
-    "code": "methods/partykit/applications/2",
-    "results": "methods/partykit/applications/2/out/results.json",
-    "skill": "skills/run-regime-tree-analysis/SKILL.md"
-   },
-   "status": "recommended, awaiting approval",
-   "novelty": "well-known"
-  },
-  {
-   "slug": "partykit-app3",
-   "type": "application",
-   "method": "partykit",
-   "date": "2026-11-10",
-   "title": "Which counties took the biggest unemployment hits in 2008 and 2020",
-   "dek": "Great Recession damage sorted on pre-crisis unemployment; COVID damage sorted on county size. Both trees clear the null and stay within reach of OLS.",
-   "verdict": "all gates pass",
-   "tags": [
-    "partykit",
-    "ctree",
-    "cross-section",
-    "counties",
-    "run-regime-tree-analysis"
-   ],
-   "links": {
-    "self": "articles/partykit-app3.html",
-    "parent": "articles/partykit.html",
-    "children": [],
-    "code": "methods/partykit/applications/3",
-    "results": "methods/partykit/applications/3/out/results.json",
-    "skill": "skills/run-regime-tree-analysis/SKILL.md"
-   },
-   "status": "recommended, awaiting approval",
-   "novelty": "well-known"
-  },
-  {
-   "slug": "scout-2026-11-11-marss",
-   "type": "scout",
-   "method": "MARSS",
-   "date": "2026-11-11",
-   "title": "Scout: MARSS splits dealer share moves into market, sticky and transient parts",
-   "dek": "State-space model from ecology (R Journal 2012), run on a PROXY Y-9C dealer-share panel for Q1. GS's equity-revenue-share loss is sticky and mirrors JPM's gain (corr −0.79, BH q = 0.04), while market factors drive 59–74% of quarterly swings for JPM, MS and BAC. Scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
-   "verdict": "scout: recommend for promote workflow",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "MARSS",
-    "state-space",
-    "compositional shares",
-    "Q1"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-11.html#m1",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-11-inspectchangepoint",
-   "type": "scout",
-   "method": "InspectChangepoint",
-   "date": "2026-11-11",
-   "title": "Scout: InspectChangepoint names which dealers moved at a break, but the breaks fail a persistence null",
-   "dek": "Sparse-projection change points (JRSS-B 2018), 9.6 ms per panel. On PROXY dealer shares, level breaks (8) are fewer than persistence-matched surrogates produce (12.4–13.3), and drift tests find no significant break: gradual migration, not shocks. Scout verdict: interesting.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "obscure",
-   "tags": [
-    "InspectChangepoint",
-    "change-points",
-    "sparse projection",
-    "Q1"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-11.html#m2",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-11-30-coda-compositional",
-   "type": "scout",
-   "method": "Compositional data analysis (Aitchison log-ratio balances)",
-   "date": "2026-11-30",
-   "title": "Scout: closure hides a positive dividend-buyback link in the payout mix",
-   "dek": "Compositional data analysis from geochemistry (Aitchison 1982; R compositions, zCompositions), run on public stress-test results and Y-9C payouts for Q3, 342 firm-years 2013–2025. Raw dividend and buyback shares correlate +0.02, but closure alone would give −0.35 (95% band −0.43 to −0.27); log-ratio proportionality is +0.53 against a null of −0.34 to −0.09. Miss: the stress path does not clearly steer the dividend/buyback channel (drawdown cluster t −1.77; plain share OLS sees the same). Walk-forward, a zero-aware hurdle beats ARDL on dividend share by 2.5% (0.2349 vs 0.2408), nine test years. All numbers computed. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "compositional data",
-    "log-ratio",
-    "payout mix",
-    "Q3",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/m/coda-compositional.html",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-12-01-wsyn-synchrony",
-   "type": "scout",
-   "method": "Wavelet synchrony (wsyn: phasor mean field, wavelet linear models)",
-   "date": "2026-12-01",
-   "title": "Scout: by timescale, spring 2020 is when settlement fails moved most in step",
-   "dek": "Wavelet synchrony tools from population ecology (Sheppard et al. 2016, 2019; R wsyn 1.0.4), run on public NY Fed dealer fails, OFR tri-party volume and Form PF for Q1, 618 weeks 2014–2026. Fails are synchronised beyond chance in every band (p 0.001; test size 3.7–5.0% on matched AR(1) panels). At 12–52 weeks March–June 2020 reaches 0.89 (null 95% 0.35), while the usual 26-week correlation is 0.20 then and peaks in March 2025. Own tri-party volume is linked to fails at 4–12 weeks in both eras (drop test p 0.002) where pooled OLS sees nothing, but explains only 3.5% of fails synchrony. Misses: Form PF's 63% 'explained' is not significant (p 0.12); no walk-forward gain over ARDL (1.019x, DM p 0.33). All numbers computed. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "niche",
-   "tags": [
-    "wavelet synchrony",
-    "Moran effect",
-    "settlement fails",
-    "Q1",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/m/wsyn-synchrony.html",
-    "parent": null,
-    "children": []
-   }
-  },
-  {
-   "slug": "scout-2026-12-06-dd-simca",
-   "type": "scout",
-   "method": "Data-driven SIMCA (DD-SIMCA; ddsimca 1.1.0)",
-   "date": "2026-12-06",
-   "title": "Scout: one-class label models flag text-vs-numbers mismatches at an honest false-alarm rate",
-   "dek": "Data-driven SIMCA from chemometrics (Rodionova, Oliveri & Pomerantsev 2016; Kucheryavskiy et al. 2024; ddsimca 1.1.0), run on the SYNTHETIC mock budgets for Q2.2. One model per stated label flags clean programs at 1.5–5.4% (target 5%). On the Corning mock, all 11 planted 'people, actually vendor' programs are rejected as off-pattern and all 23 clean false alarms as merely big. Misses: no more planted mismatches found than Mahalanobis (10/17) or logistic regression (13/17) on the Morgan Stanley mock (6/17; 17/17 after an exploratory outlier refit); drift invisible; a volatility screen beats it walk-forward. Demo reproduced exactly. Scout status: interesting; not started.",
-   "verdict": "scout: interesting",
-   "status": "scouted, not in workflow",
-   "novelty": "exotic-transfer",
-   "tags": [
-    "DD-SIMCA",
-    "one-class classification",
-    "class modelling",
-    "Q2",
-    "exotic-transfer"
-   ],
-   "links": {
-    "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-12-06.html#dd-simca",
-    "parent": null,
-    "children": []
-   }
-  }
- ]
+  "site": "analysis-skills newsroom",
+  "repo": "https://github.com/jgridifier/analysis-skills",
+  "articles": [
+    {
+      "slug": "denselines",
+      "type": "method",
+      "method": "denselines",
+      "date": "2026-11-13",
+      "title": "DenseLines: a density view of a thousand overlapping short series",
+      "dek": "Moritz & Fisher (arXiv:1808.06019). A NumPy port of the authors' Rust reference, promoted on Jared's 2026-11-13 approval. Gap-case invariants replayed; Rust pixel-parity (max rel. diff 2.1e-7 on the scout) was not re-run. Stage 2\u20133 on the real panels has not been run. Scout data were SYNTHETIC mock budgets.",
+      "verdict": "promoted (scout evidence; Stage 2\u20133 not yet run)",
+      "status": "promoted",
+      "novelty": "obscure",
+      "tags": [
+        "DenseLines",
+        "line density",
+        "visualization",
+        "Q2",
+        "run-line-density-chart"
+      ],
+      "links": {
+        "self": "articles/denselines.html",
+        "parent": null,
+        "children": [],
+        "code": "methods/denselines",
+        "results": "methods/denselines/RESULTS.md",
+        "skill": "skills/run-line-density-chart/SKILL.md"
+      }
+    },
+    {
+      "slug": "ebnm",
+      "type": "method",
+      "method": "ebnm",
+      "date": "2026-11-13",
+      "title": "ebnm: shrink many noisy observations and call which moves are real",
+      "dek": "Empirical Bayes normal means (Willwerscheid, Carbonetto & Stephens, JSS 2025), promoted on Jared's 2026-11-13 approval. Scout (SYNTHETIC mock budgets): pooling cuts 2025-level log RMSE 0.146 \u2192 0.108 and 0.138 \u2192 0.109; lfsr < 0.05 called 91 real moves with 0 wrong signs vs BH 14. No gain on text vs numbers. Stage 2\u20133 on the real panels has not been run.",
+      "verdict": "promoted (scout evidence; Stage 2\u20133 not yet run)",
+      "status": "promoted",
+      "novelty": "niche",
+      "tags": [
+        "ebnm",
+        "empirical Bayes",
+        "shrinkage",
+        "Q2",
+        "run-empirical-bayes-shrinkage"
+      ],
+      "links": {
+        "self": "articles/ebnm.html",
+        "parent": null,
+        "children": [],
+        "code": "methods/ebnm",
+        "results": "methods/ebnm/RESULTS.md",
+        "skill": "skills/run-empirical-bayes-shrinkage/SKILL.md"
+      }
+    },
+    {
+      "slug": "codyn",
+      "type": "method",
+      "method": "codyn",
+      "date": "2026-11-13",
+      "title": "codyn rank clocks: who moves, and whether the group co-moves",
+      "dek": "Community-dynamics metrics (Hallett et al., MEE 2016), promoted on Jared's 2026-11-13 approval of rank clocks. Scout (public Y-9C proxy, descriptive): 14-dealer raw-volume VR = 4.45 vs cyclic-shift null 0.44\u20132.00; foreign-only VR = 0.73, inside its null; composition walks (p = 0.001). Stage 2\u20133 on the real panels has not been run.",
+      "verdict": "promoted (scout evidence; Stage 2\u20133 not yet run)",
+      "status": "promoted",
+      "novelty": "niche",
+      "tags": [
+        "codyn",
+        "rank clocks",
+        "variance ratio",
+        "Q1",
+        "run-community-rank-analysis"
+      ],
+      "links": {
+        "self": "articles/codyn.html",
+        "parent": null,
+        "children": [],
+        "code": "methods/codyn",
+        "results": "methods/codyn/RESULTS.md",
+        "skill": "skills/run-community-rank-analysis/SKILL.md"
+      }
+    },
+    {
+      "slug": "scout-2026-11-19-poset-ranking",
+      "type": "scout",
+      "method": "Partial-order ranking (netrankr)",
+      "date": "2026-11-19",
+      "title": "Scout: weight-free dominance ranking shows which stress-test trade-offs payouts actually follow",
+      "dek": "Partial-order ranking with exact rank probabilities from network science and environmental chemistry (Schoch, Social Networks 2018; netrankr 2.0.0), run on public stress-test results for Q3: 13 severely adverse exercises 2013\u20132025, 360 firm-years. Where one firm is worse on all three indicators it paid out less in 71.5% of 2,203 pairs (null 50%, p = 0.0002). 55% of pairs are trade-offs; there, payouts follow pre-tax income (0.639) and run against the loan-loss rate (0.409), which an equal-weight composite averages to 0.552. In 2021\u201325 pairs where the SCB disagrees with the path, payouts follow the path in 78.9%. Walk-forward miss: 0.36 vs OLS 0.46, ARDL 0.67, SARIMAX 0.65. netrankr vignette reproduced. Scout status: recommend; not started.",
+      "verdict": "scout: recommend",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "partial order",
+        "Hasse diagram",
+        "ranking",
+        "Q3",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-19.html#poset-ranking",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-19-phylo-signal",
+      "type": "scout",
+      "method": "Phylogenetic signal and LIPA (phylosignal)",
+      "date": "2026-11-19",
+      "title": "Scout: comparative-biology signal tests show noise hides half the program hierarchy's growth signal",
+      "dek": "Blomberg's K, Pagel's \u03bb and local indicators of phylogenetic association (Keck et al., Ecology and Evolution 2016; phylosignal 1.3.1), run on the SYNTHETIC mock ZBB datasets for Q2 with the label hierarchy as the tree. \u03bb of per-program growth is 0.52 vs 1.22 noise-free (Corning-like) and 0.78 vs 1.12 (MS-like); a scrubbed-text tree carries less (0.35, 0.57). A relatives' mean beats a per-program OLS trend by 7.2% and 14.3% RMSE, about as well as ARDL(1). LIPA misses on mismatch (AUC 0.59, 0.53 vs OLS 0.74, 0.65) and drift. Brownian checks reproduced. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "phylogenetic signal",
+        "hierarchy",
+        "spatial autocorrelation",
+        "Q2",
+        "exotic-transfer",
+        "SYNTHETIC"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-19.html#phylo-signal",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-20-lkif",
+      "type": "scout",
+      "method": "Liang\u2013Kleeman information flow (LK_Info_flow)",
+      "date": "2026-11-20",
+      "title": "Scout: climate-science information flow finds spread moves feed fails uncertainty, but its built-in test is just Granger",
+      "dek": "Liang\u2013Kleeman information flow from climate dynamics (Liang, Entropy 2021; LK_Info_flow 3.1.2.1), run on public repo aggregates for Q1: 399 weeks 2018\u20132025 of fails, DVP and tri-party volumes, the DVP \u2212 tri-party spread, leveraged-fund positioning and VIX. Spread moves precede fails and raise their uncertainty (\u03c4 +1.7%, bootstrap p = 0.033) and damp DVP volume (\u03c4 \u22123.6%, p = 0.013); none survive Holm. Positioning \u2192 fails is Granger-significant (p = 0.012) with no flow (\u03c4 \u22120.10%). The package's test equals the lag-1 Granger t and rejects true-zero links 14\u201320% of the time on these series. Monthly Form PF: no flow. Walk-forward miss (\u22122.4% RMSE, DM p = 0.57). Liang (2021) network reproduced within 0.4 pp. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "information flow",
+        "causality",
+        "climate dynamics",
+        "Q1",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-20.html#lkif",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-20-nca-ceiling",
+      "type": "scout",
+      "method": "Necessary Condition Analysis (NCA)",
+      "date": "2026-11-20",
+      "title": "Scout: necessity ceilings show the stressed capital trough gates payouts; the SCB almost never binds",
+      "dek": "Necessary Condition Analysis from organization science (Dul, ORM 2016; Dul, van der Laan & Kuik, ORM 2020; NCA 5.1.0), run on public stress-test results for Q3: 13 severely adverse exercises 2013\u20132025, 360 firm-years. The stressed minimum CET1 ratio caps payout/RWA beyond what its correlation produces (d 0.245 vs 95th pct 0.211 under a Gaussian-copula null, p = 0.012; within-year p = 0.0002), also for dividends and buybacks. The drawdown passes the standard NCA test but its ceiling is correlation-made (p = 0.48). The trough binds for 69% of firm-years, the SCB for 1.5%. The default NCA test calls correlated-only data necessary 56\u201374% of the time at \u03c1 0.3. Misses: total payout fragile to the top-2% trim; envelope looser than a 95% quantile line. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "necessary condition",
+        "ceiling",
+        "stress tests",
+        "Q3",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-20.html#nca-ceiling",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-23-gaussian-pid",
+      "type": "scout",
+      "method": "Partial information decomposition (Gaussian PID)",
+      "date": "2026-11-23",
+      "title": "Scout: the stress buffer's payout news is synergy with the drawdown, i.e. the dividend add-on",
+      "dek": "Partial information decomposition from computational neuroscience (Williams & Beer 2010; Barrett, PRE 2015; Kay & Ince 2018; dit, gpid, gcmi), run on public stress-test results and Y-9C payouts for Q3, 2021\u20132025, 132 firm-years. Within a test year the SCB carries 0.023 bits about payout/RWA, all shared with the drawdown; the pair adds 0.097 bits of MMI synergy (firm-bootstrap CI 0.008\u20130.186; within-year Freedman\u2013Lane p = 0.0002), which is the SCB's planned-dividend add-on. OLS reads the same data as a positive SCB effect (t = +5.07, VIF 6.5). Miss: under Idep and the measure-free Hi-Fi bound the synergy CI reaches 0. Shared information of drawdown and pre-tax income rose 0.036 \u2192 0.128 bits after 2020 (p = 0.033). All numbers computed. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "partial information decomposition",
+        "synergy",
+        "stress tests",
+        "Q3",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/m/gaussian-pid.html",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-18-stem",
+      "type": "scout",
+      "method": "STEM (Short Time-series Expression Miner)",
+      "date": "2026-11-18",
+      "title": "Scout: a genomics short-series miner says which budget shapes are real, where k-means just returns clusters",
+      "dek": "STEM from genomics (Ernst, Nau & Bar-Joseph, Bioinformatics 2005; Ernst & Bar-Joseph, BMC Bioinformatics 2006; stem.jar 1.3.15), run on the SYNTHETIC mock ZBB datasets for Q2. 7 and 5 of 50 fixed shapes are over-represented on the Corning-like and MS-like mocks; with years shuffled, 1 and 0, while k-means still returns 10 and 5 clusters. Using the budget as a same-year replicate (exploratory) lifts the share of programs on their noise-free shape from 0.31 to 0.47 and 0.75 to 0.82. K-means at the same k matches or beats it on 5 of 7 planted groups, and its text-vs-numbers flag loses to an OLS slope. Paper simulation reproduced in 20 of 20 seeds; NumPy port identical to the jar. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "short time series",
+        "clustering",
+        "genomics",
+        "Q2",
+        "exotic-transfer",
+        "SYNTHETIC"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-18.html#stem",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-18-hysteresis-index",
+      "type": "scout",
+      "method": "Storm concentration\u2013discharge hysteresis index",
+      "date": "2026-11-18",
+      "title": "Scout: a river-chemistry loop index finds repo spreads peak after settlement fails, mostly at quarter-ends",
+      "dek": "The Lloyd et al. (HESS 2016) hysteresis index and Vaughan et al. (WRR 2017) flushing index from catchment hydrology, run on public weekly repo and settlement-fails aggregates for Q1. In 13 fails storms (2019\u20132026), the DVP minus tri-party spread lags fails (mean HI \u22120.17, 6 of 13 storms clearly anticlockwise, none clockwise; circular-shift p = 0.042, Holm 0.126). With quarter-end weeks masked (post hoc) it falls to \u22120.08 (p = 0.35). DVP volume and leveraged-fund positioning show no loop, and a limb term adds nothing to an ARDL walk-forward (RMSE +0.5%). Lloyd Fig. 1 reproduced exactly. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "hysteresis",
+        "storm loops",
+        "hydrology",
+        "repo",
+        "Q1",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-18.html#hysteresis-index",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-17-eca",
+      "type": "scout",
+      "method": "Event coincidence analysis (ECA)",
+      "date": "2026-11-17",
+      "title": "Scout: climate-impact event coincidence finds financing fails spike a week after leveraged-fund unwinds",
+      "dek": "Event coincidence analysis from climate-impact science (Donges et al., EPJ ST 2016; CoinCalc 2.0), run on public weekly repo, settlement-fails and CFTC positioning aggregates for Q1. 26% of financing-fails spike weeks come exactly one week after a big leveraged-fund unwind (vs about 10% by chance, circular-shift p = 0.008); builds show nothing and the reverse direction is not significant. The package's Poisson test has a 9.2\u20139.4% false-positive rate at nominal 5% on these clustered series. Paper examples reproduced exactly. Scout status: recommend for promote workflow; not started, awaiting Jared's pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "event coincidence",
+        "precursors",
+        "climate science",
+        "repo",
+        "Q1",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-17.html#eca",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-17-statis",
+      "type": "scout",
+      "method": "STATIS multi-table analysis",
+      "date": "2026-11-17",
+      "title": "Scout: STATIS finds the stress-test and payout pattern split into pre- and post-2020 eras",
+      "dek": "STATIS from sensory science and ecology (Lavit et al., CSDA 1994; Abdi et al., WIREs 2012; ade4 1.7.24), run on 13 public stress-test exercises (7 variables) for Q3. The joint pattern splits into 2013\u201319 and 2020\u201325 eras (exact p = 0.023; modified RV 0.016), with the best cut at 2021 (exploratory); no single pair is familywise significant (max-T p = 0.11), and the year-departure bootstrap was invalid. NumPy core at 3e-13 parity with ade4. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "multi-table",
+        "RV coefficient",
+        "sensory science",
+        "stress tests",
+        "Q3",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-17.html#statis",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-16-ecofolio",
+      "type": "scout",
+      "method": "Mean-variance portfolio effect (ecofolio)",
+      "date": "2026-11-16",
+      "title": "Scout: Taylor\u2019s power law says the mock program books are not as diversified as CV-based measures claim",
+      "dek": "Mean-variance portfolio effects from fisheries ecology (Anderson, Cooper & Dulvy, Methods in Ecology and Evolution 2013; ecofolio 0.1.0), run on the SYNTHETIC mock ZBB datasets for Q2.3/Q2.4. Program volatility scales with size at Taylor z = 1.67 / 1.77, not 2, so the average-CV portfolio effect (3.36 / 3.25) and the diversification ratio (3.14 / 3.10) overstate stability against the mean-variance effect (0.99 / 1.15). Part of the apparent diversification is noise. It loses to plain correlation as a hidden-group screen. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "portfolio effect",
+        "Taylor's power law",
+        "ecology",
+        "Q2",
+        "exotic-transfer",
+        "SYNTHETIC"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-16.html#ecofolio",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-16-pim",
+      "type": "scout",
+      "method": "Probabilistic index models (pim)",
+      "date": "2026-11-16",
+      "title": "Scout: probabilistic index models show the stress-test pre-tax path, not the drawdown, orders bank payouts",
+      "dek": "Probabilistic index models from biostatistics (Thas et al., JRSS-B 2012; pim 2.0.4), run within test years on public Fed stress-test results and FR Y-9C payouts for Q3. A bank with a one-IQR better severely adverse pre-tax path has the higher payout/RWA 68% of the time (Holm p = 0.02); drawdown adds nothing beyond it; the Adverse\u2013SA gap adds nothing. Before 2020 the stress ranking shows up in dividends (Holm p = 0.02); after 2020, weakly, in buybacks. OLS on payout/NI loses 43% of its slope after trimming 2% of ratios; PIM moves under 2%. The scout recommends it for the promote workflow; not started, awaiting Jared\u2019s pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "probabilistic index",
+        "rank regression",
+        "biostatistics",
+        "stress tests",
+        "Q3",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-16.html#pim",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-15-ccm",
+      "type": "scout",
+      "method": "Convergent cross mapping (pyEDM)",
+      "date": "2026-11-15",
+      "title": "Scout: convergent cross mapping finds fails and leveraged-fund positioning in the repo spread\u2019s dynamics, not in each other",
+      "dek": "Convergent cross mapping from fisheries ecology (Sugihara et al., Science 2012; Ye et al., Scientific Reports 2015; pyEDM 2.5.7), run on public CFTC TFF, NY Fed fails and OFR repo aggregates for Q1.5. Weekly fails cross-map the DVP\u2013tri-party spread (\u03c1 = 0.33) and so do leveraged-fund Treasury-futures position changes (\u03c1 = 0.25): shift-null p = 0.005, Holm 0.05 (the 200-surrogate floor), stable across halves. Positioning and fails don\u2019t cross-map either way, though linear Granger rejects both ways. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "CCM",
+        "empirical dynamic modeling",
+        "ecology",
+        "positioning vs funding",
+        "Q1",
+        "exotic",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-15.html#m1",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-15-kairos",
+      "type": "scout",
+      "method": "Seriation + event dates (kairos/tabula)",
+      "date": "2026-11-15",
+      "title": "Scout: archaeological seriation dates the repo market\u2019s venue and tenor mix, and Form PF borrowing growth sets its pace",
+      "dek": "Correspondence-analysis seriation, Por\u010di\u0107\u2019s significance test, Bellanger\u2013Husi event dates and EPPM battleship plots from archaeology (kairos 2.3.0, tabula 3.3.2), run on public OFR repo and SEC Form PF aggregates for Q1.4. The 9-segment mix orders 101 months almost exactly by date (Spearman \u22120.96, p < 0.001). A walk-forward mix clock errs by 1.06 years vs 1.92 naive. Form PF total borrowing growth leads the clock\u2019s speed by 3\u20136 months (r = 0.56, Holm p = 0.009). The scout recommends it for the promote workflow; not started, awaiting Jared\u2019s pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "obscure",
+      "tags": [
+        "seriation",
+        "event dates",
+        "archaeology",
+        "battleship plot",
+        "Q1",
+        "exotic",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-15.html#m2",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-14-crqa",
+      "type": "scout",
+      "method": "CRQA (crqa)",
+      "date": "2026-11-14",
+      "title": "Scout: cross-recurrence shows when Treasury fails and repo spreads move together, and when they stop",
+      "dek": "Cross-recurrence quantification analysis (Coco & Dale, Frontiers in Psychology 2014; The R Journal 2021), run on public Form PF, OFR repo and NY Fed fails aggregates for Q1. The run was interrupted on 11-14 and completed on 11-15. Weekly financing fails and the DVP\u2013tri-party spread are anti-recurrent in the same week (p = 0.011), from late 2018 to mid-2025, and not in the late-2025 fails spike. Form PF prime-broker borrowings show no familywise lead or lag. The first pass's windowed null was shift-invariant; that is fixed. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "CRQA",
+        "recurrence",
+        "cognitive science",
+        "lead/lag",
+        "Q1",
+        "exotic"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-14.html#m1",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-14-idr",
+      "type": "scout",
+      "method": "IDR (isodistrreg)",
+      "date": "2026-11-14",
+      "title": "Scout: isotonic distributional regression says the stress path, not the buffer, describes payouts",
+      "dek": "Isotonic distributional regression (Henzi, Ziegel & Gneiting, JRSS-B 2021; CRAN isodistrreg with a Rust core), run on public Fed stress-test results and FR Y-9C payouts for Q3. The run was interrupted on 11-14 and completed on 11-15. Projected pre-tax income gives 15% CRPS skill over climatology for next payout ranks (p = 0.003). The SCB alone gives none (\u22121.9%), with 38% of firm-years at the floor. IDR beats OLS on raw payouts, but loses with a 2-D partial order. The scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "IDR",
+        "distributional regression",
+        "weather forecasting",
+        "CRPS",
+        "Q3",
+        "exotic"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-14.html#m2",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-13-ebnm",
+      "type": "scout",
+      "method": "ebnm",
+      "date": "2026-11-13",
+      "title": "Scout: ebnm tells which of a thousand noisy budget moves are real",
+      "dek": "Empirical Bayes normal means (Willwerscheid, Carbonetto & Stephens, Journal of Statistical Software 2025), run on SYNTHETIC mock ZBB budgets for Q2. These are not real budgets. Pooling cuts each program's 2025-level error by 21\u201326%. lfsr < 0.05 calls 91 real year-on-year moves on the Corning mock, all with the right sign, where BH calls 14. It does not help on text vs numbers. The scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "ebnm",
+        "empirical Bayes",
+        "statistical genetics",
+        "shrinkage",
+        "Q2",
+        "exotic",
+        "synthetic"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-13.html#m1",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-13-denselines",
+      "type": "scout",
+      "method": "DenseLines",
+      "date": "2026-11-13",
+      "title": "Scout: DenseLines draws a thousand short budget lines as one density, once made gap-safe",
+      "dek": "Density line charts (Moritz & Fisher, arXiv 2018), run on SYNTHETIC mock ZBB budgets for Q2. The NumPy port matches the authors' Rust reference pixel for pixel (max rel. diff 2.1e-7) but is 10\u2013120\u00d7 slower. The reference renders start/stop portfolios as all-NaN. A residual brush plus a text keyword finds 94% of a hidden AI-demand group, but the brush is bandwidth-fragile. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "obscure",
+      "tags": [
+        "DenseLines",
+        "visualization",
+        "HCI",
+        "Rust",
+        "Q2",
+        "exotic",
+        "synthetic"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-13.html#m2",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-12-ecotraj",
+      "type": "scout",
+      "method": "ecotraj",
+      "date": "2026-11-12",
+      "title": "Scheduled scout (catch-up): ecotraj finds a directional residual walk in trading-asset shares",
+      "dek": "Ecological trajectory analysis (De C\u00e1ceres et al., Ecological Monographs 2019), run on a PROXY Y-9C dealer panel. Residual (non-market) clr increments on 14-dealer trading assets are directional (dir 0.595, sign-flip p = 0.008). On equity revenue the GS\u2192JPM swap sits in residual net, but the path is not directional (sign-flip p = 0.664). Scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "ecotraj",
+        "ecology",
+        "trajectories",
+        "directionality",
+        "Q1",
+        "exotic",
+        "catch-up"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-12.html#m1",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-12-lphom",
+      "type": "scout",
+      "method": "lphom",
+      "date": "2026-11-12",
+      "title": "Scheduled scout (catch-up): lphom cannot identify a quarterly share-flow matrix from this single panel",
+      "dek": "Linear-programming voter-transfer matrices (Pav\u00eda & Romero, Sociological Methods & Research 2024). On consecutive quarters of the PROXY equity-revenue panel the matrix is not identified (median bound width 0.88); a planted 1% GS\u2192JPM flow is not recovered. The method needs Form ADV filers as voting units. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "obscure",
+      "tags": [
+        "lphom",
+        "ecological inference",
+        "transfer matrix",
+        "Q1",
+        "exotic",
+        "catch-up"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-12.html#m2",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-12-adhoc-codyn",
+      "type": "scout",
+      "method": "codyn",
+      "date": "2026-11-12",
+      "title": "Ad hoc scout: codyn rank clocks and a variance ratio from ecology, aimed at Q1",
+      "dek": "Community-dynamics metrics (Hallett et al., Methods in Ecology and Evolution 2016), run on a PROXY Y-9C dealer panel. US dealer volumes co-move (Schluter VR = 4.45 vs a cyclic-shift null of 0.44\u20132.00); foreign IHC volumes do not (VR = 0.73, inside the null). Rank clocks make the GS\u2192JPM equity-revenue swap visible. Scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "codyn",
+        "ecology",
+        "rank clocks",
+        "variance ratio",
+        "Q1",
+        "ad hoc",
+        "exotic"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-12-adhoc.html#m1",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-12-adhoc-proportionality",
+      "type": "scout",
+      "method": "Lovell proportionality",
+      "date": "2026-11-12",
+      "title": "Ad hoc scout: Lovell proportionality finds a sticky JPM\u2013GS swap that gets stronger after the market is removed",
+      "dek": "A valid, no-tuning alternative to Pearson on compositions (Lovell et al., PLoS Computational Biology 2015). On the PROXY equity-revenue panel, JPM\u2013GS \u03c1 = \u22120.698 (BH q = 0.021) and \u22120.882 after residualizing on market factors (q = 0.036); JPM\u2013MS does not survive. Pearson overstates many 14-dealer pairs. Scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "obscure",
+      "tags": [
+        "proportionality",
+        "compositional data",
+        "Lovell",
+        "Q1",
+        "ad hoc",
+        "exotic"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-12-adhoc.html#m2",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-secret-sauce",
+      "type": "scout",
+      "method": "secret-sauce",
+      "date": "2026-11-12",
+      "title": "Secret sauce plans for changeforest, partykit, MARSS and InspectChangepoint",
+      "dek": "Exactly three avenues per method \u2014 Engineering, Math, and a new use on our data \u2014 grounded in the 11-10 and 11-11 runs. Top picks are all math: a dependence-aware changeforest test, time-series-valid partykit splits, a short-sample sticky label for the MARSS decomposition (a v0.1-era framework, not a forecast), and an Inspect procedure with the right size under persistent shares. Plans only.",
+      "verdict": "scout: plans only",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "secret sauce",
+        "changeforest",
+        "partykit",
+        "MARSS",
+        "InspectChangepoint"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/secret-sauce.html",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "changeforest",
+      "type": "method",
+      "method": "changeforest",
+      "date": "2026-11-10",
+      "title": "changeforest: a random forest that dates regime breaks, once you stop feeding it levels",
+      "dek": "Rust-core change-point detection that sees volatility and correlation breaks a mean test misses. Reproduced exactly in all three applications; recommended for promotion with a mandatory persistence check, awaiting Jared's approval.",
+      "verdict": "recommended, awaiting approval",
+      "tags": [
+        "changeforest",
+        "change-points",
+        "Rust",
+        "run-changepoint-analysis"
+      ],
+      "links": {
+        "self": "articles/changeforest.html",
+        "parent": null,
+        "children": [
+          "articles/changeforest-app1.html",
+          "articles/changeforest-app2.html",
+          "articles/changeforest-app3.html"
+        ],
+        "code": "methods/changeforest",
+        "results": "methods/changeforest/RESULTS.md",
+        "skill": "skills/run-changepoint-analysis/SKILL.md"
+      },
+      "status": "recommended, awaiting approval",
+      "novelty": "niche"
+    },
+    {
+      "slug": "changeforest-app1",
+      "type": "application",
+      "method": "changeforest",
+      "date": "2026-11-10",
+      "title": "Weekly rate and stress regimes: 35 breaks, and a null that finds just as many",
+      "dek": "On weekly changes of six series the break dates reproduce exactly, but a stationary VAR(1) null produces 20\u201337 breaks too. Prewhitening leaves 12 stable breaks.",
+      "verdict": "null failed raw; passes prewhitened",
+      "tags": [
+        "changeforest",
+        "weekly",
+        "prewhitening",
+        "run-changepoint-analysis"
+      ],
+      "links": {
+        "self": "articles/changeforest-app1.html",
+        "parent": "articles/changeforest.html",
+        "children": [],
+        "code": "methods/changeforest/applications/1",
+        "results": "methods/changeforest/applications/1/out/results.json",
+        "skill": "skills/run-changepoint-analysis/SKILL.md"
+      },
+      "status": "recommended, awaiting approval",
+      "novelty": "niche"
+    },
+    {
+      "slug": "changeforest-app2",
+      "type": "application",
+      "method": "changeforest",
+      "date": "2026-11-10",
+      "title": "Daily volatility and correlation regimes in 9,174 days of rates and VIX",
+      "dek": "28 breaks, 23 stable across seeds, zero under both nulls, zero for a mean-change test: this is the use changeforest is built for.",
+      "verdict": "all gates pass",
+      "tags": [
+        "changeforest",
+        "daily",
+        "volatility",
+        "correlation",
+        "run-changepoint-analysis"
+      ],
+      "links": {
+        "self": "articles/changeforest-app2.html",
+        "parent": "articles/changeforest.html",
+        "children": [],
+        "code": "methods/changeforest/applications/2",
+        "results": "methods/changeforest/applications/2/out/results.json",
+        "skill": "skills/run-changepoint-analysis/SKILL.md"
+      },
+      "status": "recommended, awaiting approval",
+      "novelty": "niche"
+    },
+    {
+      "slug": "changeforest-app3",
+      "type": "application",
+      "method": "changeforest",
+      "date": "2026-11-10",
+      "title": "Credit spreads have had three regimes since 1990, split in Aug 1998 and Jul 2012",
+      "dek": "New application: monthly changes of the GZ spread, excess bond premium, VIX and the 10y. Two breaks, both stable, zero under both nulls.",
+      "verdict": "all gates pass",
+      "tags": [
+        "changeforest",
+        "monthly",
+        "credit spreads",
+        "run-changepoint-analysis"
+      ],
+      "links": {
+        "self": "articles/changeforest-app3.html",
+        "parent": "articles/changeforest.html",
+        "children": [],
+        "code": "methods/changeforest/applications/3",
+        "results": "methods/changeforest/applications/3/out/results.json",
+        "skill": "skills/run-changepoint-analysis/SKILL.md"
+      },
+      "status": "recommended, awaiting approval",
+      "novelty": "niche"
+    },
+    {
+      "slug": "partykit",
+      "type": "method",
+      "method": "partykit",
+      "date": "2026-11-10",
+      "title": "partykit trees: readable subgroups that pass on a cross-section and overfit time series",
+      "dek": "Conditional inference trees and model-based trees reproduced exactly. They clear every gate on 3,074 counties, but a circular-shift null breaks both time-series uses. Recommended (scoped), awaiting approval. A well-known package, so less of a scout find.",
+      "verdict": "recommended (scoped), awaiting approval",
+      "tags": [
+        "partykit",
+        "ctree",
+        "MOB",
+        "R",
+        "run-regime-tree-analysis"
+      ],
+      "links": {
+        "self": "articles/partykit.html",
+        "parent": null,
+        "children": [
+          "articles/partykit-app1.html",
+          "articles/partykit-app2.html",
+          "articles/partykit-app3.html"
+        ],
+        "code": "methods/partykit",
+        "results": "methods/partykit/RESULTS.md",
+        "skill": "skills/run-regime-tree-analysis/SKILL.md"
+      },
+      "status": "recommended, awaiting approval",
+      "novelty": "well-known"
+    },
+    {
+      "slug": "partykit-app1",
+      "type": "application",
+      "method": "partykit",
+      "date": "2026-11-10",
+      "title": "A VIX-led regime tree for credit spreads: readable, stable, and not real enough",
+      "dek": "The 4-leaf tree reproduces exactly and VIX wins the root in about 70% of bootstraps. But a shifted response still splits 60% of the time, and the tree loses to the historical mean out of sample.",
+      "verdict": "null and baseline failed",
+      "tags": [
+        "partykit",
+        "ctree",
+        "time series",
+        "credit spreads",
+        "run-regime-tree-analysis"
+      ],
+      "links": {
+        "self": "articles/partykit-app1.html",
+        "parent": "articles/partykit.html",
+        "children": [],
+        "code": "methods/partykit/applications/1",
+        "results": "methods/partykit/applications/1/out/results.json",
+        "skill": "skills/run-regime-tree-analysis/SKILL.md"
+      },
+      "status": "recommended, awaiting approval",
+      "novelty": "well-known"
+    },
+    {
+      "slug": "partykit-app2",
+      "type": "application",
+      "method": "partykit",
+      "date": "2026-11-10",
+      "title": "When financial conditions tighten, credit spreads react twice as hard to VIX",
+      "dek": "A model-based tree splits once, at NFCI 0.057, and beats a calendar break. The catch: shifted state variables split 53% of the time too.",
+      "verdict": "null failed; baseline passed",
+      "tags": [
+        "partykit",
+        "MOB",
+        "time series",
+        "run-regime-tree-analysis"
+      ],
+      "links": {
+        "self": "articles/partykit-app2.html",
+        "parent": "articles/partykit.html",
+        "children": [],
+        "code": "methods/partykit/applications/2",
+        "results": "methods/partykit/applications/2/out/results.json",
+        "skill": "skills/run-regime-tree-analysis/SKILL.md"
+      },
+      "status": "recommended, awaiting approval",
+      "novelty": "well-known"
+    },
+    {
+      "slug": "partykit-app3",
+      "type": "application",
+      "method": "partykit",
+      "date": "2026-11-10",
+      "title": "Which counties took the biggest unemployment hits in 2008 and 2020",
+      "dek": "Great Recession damage sorted on pre-crisis unemployment; COVID damage sorted on county size. Both trees clear the null and stay within reach of OLS.",
+      "verdict": "all gates pass",
+      "tags": [
+        "partykit",
+        "ctree",
+        "cross-section",
+        "counties",
+        "run-regime-tree-analysis"
+      ],
+      "links": {
+        "self": "articles/partykit-app3.html",
+        "parent": "articles/partykit.html",
+        "children": [],
+        "code": "methods/partykit/applications/3",
+        "results": "methods/partykit/applications/3/out/results.json",
+        "skill": "skills/run-regime-tree-analysis/SKILL.md"
+      },
+      "status": "recommended, awaiting approval",
+      "novelty": "well-known"
+    },
+    {
+      "slug": "scout-2026-11-11-marss",
+      "type": "scout",
+      "method": "MARSS",
+      "date": "2026-11-11",
+      "title": "Scout: MARSS splits dealer share moves into market, sticky and transient parts",
+      "dek": "State-space model from ecology (R Journal 2012), run on a PROXY Y-9C dealer-share panel for Q1. GS's equity-revenue-share loss is sticky and mirrors JPM's gain (corr \u22120.79, BH q = 0.04), while market factors drive 59\u201374% of quarterly swings for JPM, MS and BAC. Scout recommends it for the promote workflow; not started, awaiting Jared's pick.",
+      "verdict": "scout: recommend for promote workflow",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "MARSS",
+        "state-space",
+        "compositional shares",
+        "Q1"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-11.html#m1",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-11-inspectchangepoint",
+      "type": "scout",
+      "method": "InspectChangepoint",
+      "date": "2026-11-11",
+      "title": "Scout: InspectChangepoint names which dealers moved at a break, but the breaks fail a persistence null",
+      "dek": "Sparse-projection change points (JRSS-B 2018), 9.6 ms per panel. On PROXY dealer shares, level breaks (8) are fewer than persistence-matched surrogates produce (12.4\u201313.3), and drift tests find no significant break: gradual migration, not shocks. Scout verdict: interesting.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "obscure",
+      "tags": [
+        "InspectChangepoint",
+        "change-points",
+        "sparse projection",
+        "Q1"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-11-11.html#m2",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-11-30-coda-compositional",
+      "type": "scout",
+      "method": "Compositional data analysis (Aitchison log-ratio balances)",
+      "date": "2026-11-30",
+      "title": "Scout: closure hides a positive dividend-buyback link in the payout mix",
+      "dek": "Compositional data analysis from geochemistry (Aitchison 1982; R compositions, zCompositions), run on public stress-test results and Y-9C payouts for Q3, 342 firm-years 2013\u20132025. Raw dividend and buyback shares correlate +0.02, but closure alone would give \u22120.35 (95% band \u22120.43 to \u22120.27); log-ratio proportionality is +0.53 against a null of \u22120.34 to \u22120.09. Miss: the stress path does not clearly steer the dividend/buyback channel (drawdown cluster t \u22121.77; plain share OLS sees the same). Walk-forward, a zero-aware hurdle beats ARDL on dividend share by 2.5% (0.2349 vs 0.2408), nine test years. All numbers computed. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "compositional data",
+        "log-ratio",
+        "payout mix",
+        "Q3",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/m/coda-compositional.html",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-12-01-wsyn-synchrony",
+      "type": "scout",
+      "method": "Wavelet synchrony (wsyn: phasor mean field, wavelet linear models)",
+      "date": "2026-12-01",
+      "title": "Scout: by timescale, spring 2020 is when settlement fails moved most in step",
+      "dek": "Wavelet synchrony tools from population ecology (Sheppard et al. 2016, 2019; R wsyn 1.0.4), run on public NY Fed dealer fails, OFR tri-party volume and Form PF for Q1, 618 weeks 2014\u20132026. Fails are synchronised beyond chance in every band (p 0.001; test size 3.7\u20135.0% on matched AR(1) panels). At 12\u201352 weeks March\u2013June 2020 reaches 0.89 (null 95% 0.35), while the usual 26-week correlation is 0.20 then and peaks in March 2025. Own tri-party volume is linked to fails at 4\u201312 weeks in both eras (drop test p 0.002) where pooled OLS sees nothing, but explains only 3.5% of fails synchrony. Misses: Form PF's 63% 'explained' is not significant (p 0.12); no walk-forward gain over ARDL (1.019x, DM p 0.33). All numbers computed. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "niche",
+      "tags": [
+        "wavelet synchrony",
+        "Moran effect",
+        "settlement fails",
+        "Q1",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/m/wsyn-synchrony.html",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
+      "slug": "scout-2026-12-06-dd-simca",
+      "type": "scout",
+      "method": "Data-driven SIMCA (DD-SIMCA; ddsimca 1.1.0)",
+      "date": "2026-12-06",
+      "title": "Scout: one-class label models flag text-vs-numbers mismatches at an honest false-alarm rate",
+      "dek": "Data-driven SIMCA from chemometrics (Rodionova, Oliveri & Pomerantsev 2016; Kucheryavskiy et al. 2024; ddsimca 1.1.0), run on the SYNTHETIC mock budgets for Q2.2. One model per stated label flags clean programs at 1.5\u20135.4% (target 5%). On the Corning mock, all 11 planted 'people, actually vendor' programs are rejected as off-pattern and all 23 clean false alarms as merely big. Misses: no more planted mismatches found than Mahalanobis (10/17) or logistic regression (13/17) on the Morgan Stanley mock (6/17; 17/17 after an exploratory outlier refit); drift invisible; a volatility screen beats it walk-forward. Demo reproduced exactly. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "obscure",
+      "tags": [
+        "DD-SIMCA",
+        "one-class classification",
+        "class modelling",
+        "Q2",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/2026-12-06.html#dd-simca",
+        "parent": null,
+        "children": []
+      }
+    }
+  ]
 }
