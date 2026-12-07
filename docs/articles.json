@@ -912,6 +912,29 @@
       }
     },
     {
+      "slug": "scout-2026-12-07-gdm",
+      "type": "scout",
+      "method": "Generalized dissimilarity modelling (GDM; gdm 1.6.0-7)",
+      "date": "2026-12-07",
+      "title": "Scout: reverse-repo borrowing, not prime-broker borrowing, tracks the repo venue-and-tenor mix",
+      "dek": "Generalized dissimilarity modelling from community ecology (Ferrier et al. 2007; Mokany et al. 2022; R gdm 1.6.0-7), run on public OFR repo volumes (9 venue x tenor segments), SEC Form PF tab 8.27 borrowings, NY Fed fails and the DVP rate for Q1.4, monthly 2018-05 to 2025-12. Once time is in, Form PF reverse-repo borrowing carries 2.85 points of deviance explained (circular-shift p 0.005) and prime-broker borrowing 0.20 (p 0.20); the rate level adds nothing. The usual partial Mantel test calls prime-broker borrowing significant (p 0.001), but site permutation rejected 38% of no-link random walks (shift null 13%), so the reverse-repo result is suggestive. Misses: no walk-forward gain over OLS, ARDL or SARIMAX; gdm failed to fit in 14 windows. README example reproduced exactly. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "obscure",
+      "tags": [
+        "GDM",
+        "beta diversity",
+        "dissimilarity",
+        "Q1",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/m/gdm.html",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
       "slug": "scout-2026-12-06-dd-simca",
       "type": "scout",
       "method": "Data-driven SIMCA (DD-SIMCA; ddsimca 1.1.0)",
