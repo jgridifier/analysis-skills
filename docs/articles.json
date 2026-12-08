@@ -920,7 +920,7 @@
       "dek": "The Budyko water-energy curve from catchment hydrology (Fu's equation; Wang & Hejazi 2011 split; R budykoR 1.1.0), run on public Fed DFAST results and FR Y-9C payouts for Q3, 329 firm-years 2013\u20132025. Supply = net income, demand = stressed CET1 headroom above 4.5%, payout = dividends + buybacks. In 96.7% of firm-years the headroom exceeds a year's earnings, so payouts sit on the flat part of the curve, which is why OLS finds no headroom link (p 0.75). The era split disagrees with OLS but rests on a contested trajectory assumption (Reaver et al. 2022). Misses: the curve fits worse than a flat mean (R\u00b2 \u22120.03), no walk-forward gain over ARDL, no 2020 restriction dip. README example reproduced exactly. Scout status: interesting; not started.",
       "verdict": "scout: interesting",
       "status": "scouted, not in workflow",
-      "novelty": "exotic-transfer",
+      "novelty": "obscure",
       "tags": [
         "Budyko",
         "hydrology",
