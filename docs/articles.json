@@ -935,6 +935,30 @@
       }
     },
     {
+      "slug": "scout-2026-12-09-dc-ca",
+      "type": "scout",
+      "method": "Double constrained correspondence analysis (douconca 1.2.6.1)",
+      "date": "2026-12-09",
+      "title": "Scout: random budget features look like trends; ecology's max test fixes it",
+      "dek": "Double constrained correspondence analysis from community ecology (ter Braak, \u0160milauer & Dray 2018; R douconca 1.2.6.1), run on the SYNTHETIC Q2 mock budget books with programs as species, labels and description text as traits, and fiscal years as sites. On 500 random features per book, panel OLS (even program-clustered) and spend-weighted trend lines call 11\u201372% of them significant trends; dc-CA's max test with function-level permutation stays at 1.6\u20135.6%. Description text adds almost nothing over labels (\u00d71.005, \u00d71.038). Misses: no edge for hidden cluster members, the 5-year book cannot pass the year-level test, no walk-forward gain over ARDL. Home-paper Dune case reproduced exactly. Scout status: interesting; not started.",
+      "verdict": "scout: interesting",
+      "status": "scouted, not in workflow",
+      "novelty": "exotic-transfer",
+      "tags": [
+        "dc-CA",
+        "fourth-corner",
+        "community ecology",
+        "budgets",
+        "Q2",
+        "exotic-transfer"
+      ],
+      "links": {
+        "self": "https://jgridifier.github.io/research-lab/methods-scout/m/dc-ca.html",
+        "parent": null,
+        "children": []
+      }
+    },
+    {
       "slug": "scout-2026-12-07-gdm",
       "type": "scout",
       "method": "Generalized dissimilarity modelling (GDM; gdm 1.6.0-7)",
